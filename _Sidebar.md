@@ -1,7 +1,7 @@
 # My menu
 * [Home] 
 * [Table of contents] 
-* [Logo]
+* [UI Design]
 * [Documenting file] 
 
  
